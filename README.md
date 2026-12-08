@@ -1,15 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=230&section=header&text=Jinugu%20Adithya%20Prasanna%20Koti%20Reddy&fontSize=35&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer&descAlignY=62&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:7C3AED&height=230&section=header&text=Jinugu%20Adithya%20Prasanna%20Koti%20Reddy&fontSize=35&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20Software%20Engineer&descAlignY=62&descSize=18" width="100%"/>
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,django,flask,fastapi,react,js,html,css,tailwind,postgres,mysql" height="55"/>
+<img src="https://skillicons.dev/icons?i=python,django,flask,fastapi,react,javascript,html,css,tailwind,postgres,mysql,docker" height="55"/>
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/jinugu-adithya-prasanna-kotireddy">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/Adithya9856/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 <a href="mailto:jinuguadithyaprasannakotireddy@gmail.com">
@@ -30,9 +34,11 @@
 
 ### Backend Developer | Software Engineer
 
-**Python • Django • Flask • FastAPI**
+**Python • Django • Flask • FastAPI • REST APIs**
 
-I am a developer interested in building backend applications, developing REST APIs, and working with databases. I enjoy learning new technologies and improving my programming skills by building projects.
+Aspiring Backend Developer with a strong foundation in Python, object-oriented programming, SQL, and RESTful API development. Interested in building scalable, reliable, and maintainable backend applications.
+
+I enjoy solving problems, learning new technologies, and developing practical applications that improve my software development skills.
 
 </div>
 
@@ -44,8 +50,8 @@ I am a developer interested in building backend applications, developing REST AP
 
 | 🖥️ Frontend Development | ⚙️ Backend Development | 🗄️ Database Management | 🔗 API Development |
 |:---:|:---:|:---:|:---:|
-| Responsive interfaces | Backend applications | Database operations | REST API development |
-| React & JavaScript | Python frameworks | PostgreSQL & MySQL | API integration |
+| React & JavaScript | Python Frameworks | PostgreSQL & MySQL | REST API Development |
+| HTML, CSS & Tailwind | Django, Flask & FastAPI | SQL & Database Integration | API Integration |
 
 </div>
 
@@ -55,35 +61,55 @@ I am a developer interested in building backend applications, developing REST AP
 
 <div align="center">
 
-## 🎨 Frontend
+## 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=react,javascript,html,css,tailwind"/>
+<img src="https://skillicons.dev/icons?i=python,javascript"/>
 
 <br/><br/>
 
-## ⚙️ Backend
+## 🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=python,django,flask,fastapi"/>
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind"/>
+
+<br/><br/>
+
+## ⚙️ Backend Development
+
+<img src="https://skillicons.dev/icons?i=django,flask,fastapi"/>
 
 <br/><br/>
 
 ## 🗄️ Database
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis"/>
 
 <br/><br/>
 
-## ☁️ Cloud & DevOps
+## ☁️ DevOps & Tools
 
-Currently exploring Docker.
-
-<br/><br/>
-
-## 🧰 Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode"/>
 
 <br/><br/>
+
+## 🧠 Python Libraries & Machine Learning
+
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Random Forest
+- XGBoost
+- AdaBoost
+
+<br/>
+
+## 📚 Additional Knowledge
+
+- Object-Oriented Programming
+- Microservices Fundamentals
+- Kubernetes Fundamentals
+- CI/CD Fundamentals
+- SQL Triggers, Stored Procedures and Views
 
 </div>
 
@@ -95,31 +121,15 @@ Currently exploring Docker.
 
 ## Backend Development Workflow
 
-**💡 Understand Requirements**
-
-⬇️
-
-**🏗️ Design Backend Logic**
-
-⬇️
-
-**⚙️ Develop Applications**
-
-⬇️
-
-**🔗 Build REST APIs**
-
-⬇️
-
-**🗄️ Integrate Databases**
-
-⬇️
-
-**🧪 Test and Debug**
-
-⬇️
-
-**🚀 Improve and Maintain**
+| Stage | Focus |
+|:---:|---|
+| 💡 01 | Understand Requirements |
+| 🏗️ 02 | Design Application Architecture |
+| ⚙️ 03 | Develop Backend Logic |
+| 🔗 04 | Build REST APIs |
+| 🗄️ 05 | Integrate Databases |
+| 🧪 06 | Test and Debug |
+| 🚀 07 | Deploy and Improve |
 
 </div>
 
@@ -129,30 +139,109 @@ Currently exploring Docker.
 
 <div align="center">
 
-## 🩸 Anemia Severity Prediction
+## 🚩 Application Feature Management and Release Control System
 
-### Machine Learning-Based Multi-Level Anemia Classification
+### Feature Flag Management Across Multiple Environments
 
-A CBC-based clinical decision-support project that predicts anemia severity using machine learning models.
+A web-based feature flag management system designed to control application features across development, staging, and production environments.
 
 **Technologies:**
-- Python
-- Random Forest
-- AdaBoost
-- XGBoost
-- SMOTE
-- Streamlit
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 
 </div>
 
-### ✨ Features
+### ✨ Key Features
 
-- CBC parameter-based prediction
-- Multi-level anemia severity classification
-- Ensemble learning approach
-- SMOTE for handling class imbalance
-- Feature importance analysis
-- Food recommendation concept
+- Feature flag creation and management.
+- Multiple environment support.
+- User-based and group-based targeting.
+- Percentage-based feature rollouts.
+- Feature evaluation logic.
+- Redis caching for frequently accessed configurations.
+- Audit logging and evaluation analytics.
+- SQLAlchemy database modeling and Alembic migrations.
+
+---
+
+<div align="center">
+
+## 🩸 Anemia Severity Prediction System
+
+### Machine Learning-Based Anemia Severity Classification
+
+A machine learning application developed to predict anemia severity using patient-related input features and CBC parameters.
+
+**Technologies:**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+
+</div>
+
+### ✨ Key Features
+
+- CBC parameter-based prediction.
+- Multi-level anemia severity classification.
+- Data preprocessing and feature preparation.
+- Machine learning model training and evaluation.
+- Flask-based prediction application.
+- Food recommendation concept.
+
+---
+
+# 💼 Internship Experience
+
+<div align="center">
+
+## Infosys Springboard – Virtual Internship 7.0
+
+<badge color="success">Completed</badge>
+
+**July 2026 – September 2026**
+
+### Application Feature Management and Release Control System
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,git,github"/>
+
+</div>
+
+### What I Worked On
+
+- Participated in an eight-week team-based virtual internship.
+- Gained practical exposure to backend application architecture.
+- Worked with Python FastAPI and REST API development.
+- Gained experience with PostgreSQL and database integration.
+- Explored Redis caching and Docker.
+- Worked with Pytest, Git, and GitHub.
+- Collaborated across backend, frontend, database, and API integration activities.
+
+---
+
+# 🎓 Education
+
+<div align="center">
+
+### Bachelor of Technology (B.Tech)
+
+**ANU College of Engineering & Technology**
+
+<badge color="success">2026</badge>
+
+**CGPA: 8.3 / 10**
+
+</div>
+
+---
+
+# 🏆 Certifications
+
+- Infosys Springboard Virtual Internship Certificate
+- Python Programming Certificate
 
 ---
 
@@ -160,13 +249,13 @@ A CBC-based clinical decision-support project that predicts anemia severity usin
 
 <div align="center">
 
-| 🐍 Python | 🌐 Web Development | ⚙️ Backend Development | 🔗 REST APIs |
+| 🐍 Python | 🎨 Frontend | ⚙️ Backend | 🔗 REST APIs |
 |:---:|:---:|:---:|:---:|
-| Programming | Frontend | Frameworks | API Development |
+| Programming | React | FastAPI | API Development |
 
-| 🗄️ Databases | 🧠 Problem Solving | 🐳 Docker | 🚀 Software Engineering |
+| 🗄️ Databases | 🧠 DSA | 🐳 Docker | 🚀 Software Engineering |
 |:---:|:---:|:---:|:---:|
-| SQL | DSA | Learning | Continuous Growth |
+| SQL | Problem Solving | Learning | Continuous Growth |
 
 </div>
 
@@ -176,11 +265,13 @@ A CBC-based clinical decision-support project that predicts anemia severity usin
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🐳%20Docker-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🐳%20Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 
 <img src="https://img.shields.io/badge/⚙️%20Backend%20Development-2563EB?style=for-the-badge"/>
 
 <img src="https://img.shields.io/badge/🔗%20REST%20APIs-06B6D4?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/🧠%20Data%20Structures%20%26%20Algorithms-8B5CF6?style=for-the-badge"/>
 
 </div>
 
@@ -209,6 +300,26 @@ A CBC-based clinical decision-support project that predicts anemia severity usin
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=Adithya9856&theme=transparent&hide_border=true" width="70%"/>
+
+</div>
+
+---
+
+# 🧩 LeetCode Profile
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Adithya9856/">
+
+<img src="https://img.shields.io/badge/LeetCode-Adithya9856-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+
+</a>
+
+<br/><br/>
+
+### Practicing Data Structures and Algorithms
+
+Focused on improving problem-solving skills through consistent coding practice.
 
 </div>
 
@@ -244,8 +355,16 @@ A CBC-based clinical decision-support project that predicts anemia severity usin
 
 <div align="center">
 
+<a href="https://github.com/Adithya9856">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 <a href="https://www.linkedin.com/in/jinugu-adithya-prasanna-kotireddy">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/Adithya9856/">
+<img src="https://img.shields.io/badge/LeetCode-Visit-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 <a href="mailto:jinuguadithyaprasannakotireddy@gmail.com">
@@ -255,5 +374,7 @@ A CBC-based clinical decision-support project that predicts anemia severity usin
 <br/><br/>
 
 ### Thanks for visiting my GitHub profile! 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:0F172A&height=140&section=footer" width="100%"/>
 
 </div>
